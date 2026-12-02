@@ -15,6 +15,7 @@ Use that address in the Chrome Web Store, Microsoft Edge Add-ons and addons.mozi
 | WhatsApp CRM Pro | https://edmmaboat00.github.io/policies/whatsapp-crm-pro/ |
 | Salary Calculator | https://edmmaboat00.github.io/policies/salary-calculator/ |
 | GPhotos Sweeper | https://edmmaboat00.github.io/policies/gphotos-sweeper/ |
+| PDF Studio | https://edmmaboat00.github.io/policies/pdf-studio/ |
 
 The last five were copied unchanged from their original single-policy repos (`youtube-video-toolkit` from
 YouTube-ToolKit-Policy, `note-pro` from note-pro-privacy, `whatsapp-crm-pro` from whatsapp-crm-pro-privacy,
