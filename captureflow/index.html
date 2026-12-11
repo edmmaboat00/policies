@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Privacy policy for the CaptureFlow: Screen Recorder &amp; Video Editor browser extension.">
+<title>Privacy Policy — CaptureFlow: Screen Recorder &amp; Video Editor</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6fb;color:#1c2333;font:17px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}main{max-width:860px;margin:48px auto;padding:48px;background:#fff;border:1px solid #dde2ee;border-radius:18px;border-top:6px solid #3b6cf6}h1{font-size:clamp(28px,5vw,38px);line-height:1.2;letter-spacing:-.8px;margin:0 0 20px}h2{font-size:22px;line-height:1.3;margin:32px 0 12px;color:#2d4fb8}p{margin:0 0 18px}h1+p{color:#5c6578;font-size:14px}li{margin:10px 0}ul{padding-left:24px}a{color:#2d5be0}@media(max-width:600px){main{margin:16px;padding:26px 22px}}@media print{body{background:white;font-size:11pt}main{margin:0;padding:0;border:0;max-width:none}h2{break-after:avoid}}
+</style>
+</head>
+<body><main>
+<h1>Privacy Policy for CaptureFlow: Screen Recorder &amp; Video Editor</h1>
+<p>Last updated: December 11, 2026</p>
+<p>This policy describes how CaptureFlow: Screen Recorder &amp; Video Editor ("CaptureFlow") handles information when you use the browser extension for Chrome, Edge and Firefox.</p>
+
+<h2>Information handling</h2>
+<p>CaptureFlow has no account system, no analytics and no advertising trackers, and it does not operate a server of its own. The developer does not receive, collect, sell or share your information.</p>
+
+<h2>Your screenshots and recordings stay on your device</h2>
+<p>Every screenshot, screen recording, camera and microphone recording, video project and workflow guide is made, edited and exported inside your browser. None of it is uploaded. Captions from speech also run on your device: the sound of your video is never sent anywhere.</p>
+<p>The extension captures only when you ask it to: when you choose a screenshot, start a recording or start a guide from the popup, the right-click menu or a keyboard shortcut.</p>
+
+<h2>What the extension uses, and when</h2>
+<ul>
+<li><strong>Screenshots:</strong> a visible-area, selected-area or full-page screenshot captures the current tab when you ask. For a full page, the extension scrolls the page, briefly hides cookie banners and pop-ups so they are not in the picture, and puts everything back afterwards. Screen, window and other-tab captures go through your browser's own sharing picker, where you choose what to share.</li>
+<li><strong>Screen, tab and area recording:</strong> recording starts only after you press Record (and, for a screen or window, after you choose it in the browser's picker) and stops when you press Stop. Tab and system sound are included only if you turn them on.</li>
+<li><strong>Camera and microphone:</strong> used only when you turn the camera bubble or microphone on for a recording, or open the camera preview. Your browser asks for your permission first, and you can withdraw it at any time in the browser's site settings.</li>
+<li><strong>Workflow guides:</strong> while a guide you started is running, the extension notes the steps you take on that page: which link or button you click and the label of each field you fill in. It never records what you type into fields. Each step gets a screenshot in which passwords, payment fields, every filled-in field, parts marked as sensitive and embedded frames are blurred. Each step also keeps the page's title and address so the guide can say "Go to …". A control on the page shows that a guide is running, with Pause and Finish; moving to another website pauses it.</li>
+<li><strong>Clipboard:</strong> the extension writes to your clipboard only when you click Copy.</li>
+<li><strong>Downloads:</strong> files are saved only when you export or download them, to the place you choose.</li>
+</ul>
+<p>Apart from the steps of a guide you started, the extension does not read the content of the web pages you visit, and it does not collect your browsing history.</p>
+
+<h2>The only network use: the speech model</h2>
+<p>The first time you press Generate captions ("Captions from speech"), the extension downloads the Whisper speech-recognition model you picked (about 41 MB for Fast or 77 MB for Better) from huggingface.co and keeps it in your browser's cache so it is not downloaded again. This download is a data file, not program code, and it sends nothing about you, your videos or your sound to Hugging Face apart from the ordinary request for the file (which, like any web request, reveals your IP address to that site under its own privacy policy). If you never use Captions from speech, the extension makes no network requests of its own.</p>
+
+<h2>Information stored on your device</h2>
+<p>The extension uses your browser's local storage (IndexedDB, Cache Storage and extension storage) to keep:</p>
+<ul>
+<li>your screenshots and recordings, with their thumbnails, notes, names, folders, favourites and the page title and address they were taken from;</li>
+<li>your edits and video projects: annotations, clips, imported videos, pictures and music, text, captions and sound settings;</li>
+<li>your workflow guides, with their steps and step screenshots;</li>
+<li>the speech model, if you downloaded it for captions;</li>
+<li>your settings, such as capture delay, recording quality, annotation defaults, watermark and how many captures to keep.</li>
+</ul>
+<p>This information stays in the browser profile where the extension is installed and is not uploaded. You can delete captures and guides one by one or in bulk in the library, set captures to be removed automatically after an age or a count, and clear all local data on the Settings page (which offers to save a backup first). A backup is a ZIP file saved only to your computer; restoring one replaces the library on this device. Files you export or back up stay wherever you saved them until you delete them. Uninstalling the extension deletes everything it has stored.</p>
+
+<h2>Permissions</h2>
+<ul>
+<li><strong>Active tab and scripting:</strong> let the extension capture the current tab and, for full-page and selected-area screenshots and guides, run its capture code on that tab — only after you open the extension, use its shortcut or its right-click menu there.</li>
+<li><strong>Tab capture and offscreen document:</strong> record the current tab's picture and sound when you start a recording.</li>
+<li><strong>Downloads:</strong> save the files you export or download.</li>
+<li><strong>Context menus:</strong> add the CaptureFlow items to the right-click menu.</li>
+<li><strong>Storage and unlimited storage:</strong> keep your captures, projects, guides and settings locally, as described above. Recordings can be large, and this lets the extension keep them without hitting the browser's small default storage limit.</li>
+</ul>
+<p>CaptureFlow does not request access to all websites, your browsing history, bookmarks or cookies. All extension code is included in the installed package; the extension does not download or execute remotely hosted code.</p>
+
+<h2>Your choices</h2>
+<p>You can turn the camera, microphone and tab or system sound on or off for each recording, pause or finish a guide at any time, delete captures, guides and saved data, and disable or uninstall the extension through your browser's extension manager.</p>
+
+<h2>Children</h2>
+<p>CaptureFlow is a general-purpose tool and does not knowingly collect information from anyone, including children, because it does not collect information at all.</p>
+
+<h2>Changes to this policy</h2>
+<p>This policy may be updated when the extension's information-handling practices change. The date above identifies the latest revision.</p>
+
+<h2>Contact</h2>
+<p>For privacy questions, use the developer contact or support option on the extension's store listing.</p>
+</main></body>
+</html>
