@@ -18,6 +18,7 @@ Use that address in the Chrome Web Store, Microsoft Edge Add-ons and addons.mozi
 | PDF Studio | https://edmmaboat00.github.io/policies/pdf-studio/ |
 | Photo Editor Pro | https://edmmaboat00.github.io/policies/photo-editor-pro/ |
 | CaptureFlow: Screen Recorder & Video Editor | https://edmmaboat00.github.io/policies/captureflow/ |
+| GlossPop: Translator, Dictionary & Read Aloud | https://edmmaboat00.github.io/policies/glosspop/ |
 
 The last five were copied unchanged from their original single-policy repos (`youtube-video-toolkit` from
 YouTube-ToolKit-Policy, `note-pro` from note-pro-privacy, `whatsapp-crm-pro` from whatsapp-crm-pro-privacy,
