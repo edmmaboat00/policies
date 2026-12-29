@@ -13,7 +13,7 @@
 </head>
 <body>
   <h1>Privacy Policy — Video Downloader</h1>
-  <p class="muted">Last updated: November 19, 2026</p>
+  <p class="muted">Last updated: December 29, 2026</p>
 
   <p>Video Downloader ("the extension") is a browser extension for Chrome, Edge and Firefox that lists
   the videos on the web page you are viewing and saves the ones you choose to your computer, with a
@@ -28,7 +28,14 @@
   <p>The following is saved <em>locally on your own device</em> using the browser's
   <code>storage</code> API, and is removed if you uninstall the extension:</p>
   <ul>
-    <li>The list of videos found on each open tab (cleared when the tab closes).</li>
+    <li>The list of videos found on each open tab.</li>
+    <li>From version 1.7.4, the videos found on pages you have closed, with each page's address and title, so
+    you can still download them. The last 20 pages are kept for 7 days; older ones are deleted the next time
+    this list changes. Pages from private or incognito windows are not kept in this list. You can remove any
+    page or clear the whole list under "From closed pages". In earlier versions, a tab's list is cleared when
+    the tab closes.</li>
+    <li>In Chrome and Edge, a temporary copy of a video while it downloads from a site that needs the page's
+    address (see section 3). It is deleted once the video is saved or the download is cancelled.</li>
     <li>Your download queue: titles, addresses, progress and status of downloads.</li>
     <li>A download log of up to 500 entries: page address, file name, size, and the reason a download
     failed. You can clear it any time under Settings → Download log.</li>
@@ -39,7 +46,9 @@
   <h2>3. Connections the extension makes</h2>
   <ul>
     <li><strong>The sites you visit and download from</strong>, to check a video's type and size and
-    to download the video you chose.</li>
+    to download the video you chose. Some sites only send a video to requests that name the page it is on.
+    For those, the extension includes that page's address (the standard "Referer" header) in its own request
+    for the video, as your browser does when the page plays it.</li>
     <li><strong>YouTube's public oEmbed service</strong>, on YouTube pages only, to read a video's title.</li>
     <li><strong>The optional Video Downloader Helper app</strong> on your own Windows computer, when you
     download something that needs it (videos that play in pieces, and social video posts). The extension
@@ -57,6 +66,10 @@
     <li><strong>notifications</strong> — tell you when a download finishes.</li>
     <li><strong>contextMenus</strong> — add "Download this video" to the right-click menu.</li>
     <li><strong>nativeMessaging</strong> — talk to the optional helper app on your computer.</li>
+    <li><strong>declarativeNetRequestWithHostAccess</strong> — add the page's address to the extension's own
+    video requests, for sites that need it. Requests made by the pages you visit are not changed.</li>
+    <li><strong>offscreen</strong> (Chrome and Edge) — collect a video the browser's own downloader cannot
+    request, then save it.</li>
     <li><strong>access to all websites</strong> — videos can be on any site; the extension looks for
     them only on the pages you visit.</li>
   </ul>
